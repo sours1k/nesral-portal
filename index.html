@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><title>НЕСРАЛ | Ночной зачёт</title>
+<style>
+:root{color-scheme:dark;--panel:#231d1b;--line:#554137;--ink:#f3e5cd;--quiet:#d0bfa5;--hot:#ffb77a;--green:#a4cf9d}
+*{box-sizing:border-box}body{margin:0;background:#191615;color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{color:var(--hot)}button,input{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.wrap{width:min(1120px,100% - 32px);margin:auto}header{border-bottom:1px solid var(--line);background:#201a18}header .wrap{padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-weight:900;font-style:italic;letter-spacing:.08em}.mono{font:700 .75rem/1.3 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--hot)}
+nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--quiet);font-size:.875rem}
+.hero{position:relative;overflow:hidden;padding:clamp(23px,5vw,63px) clamp(18px,4vw,47px);border:1px solid var(--line);background:repeating-linear-gradient(0deg,#0000 0 2px,#0002 3px 4px),radial-gradient(ellipse at 86% 60%,#6c372d,#28211c 68%);margin:25px 0 16px}
+.hero:after{content:'';position:absolute;inset:0 auto 0 82%;width:43%;opacity:.25;background:repeating-linear-gradient(135deg,#d67943 0 15px,transparent 15px 32px);pointer-events:none}
+h1{font-size:clamp(2.1rem,6.1vw,4.7rem);margin:.12em 0;line-height:.98;font-weight:950;font-style:italic;letter-spacing:-.05em;max-width:730px}h2{font-size:1.55rem;line-height:1.1;margin:.3em 0}p{margin:.5em 0;color:var(--quiet)}.hero p{max-width:575px}
+.titlebar,.card .bar{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:.73rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--green);border:1px solid #536348;background:#1f2720;padding:5px 9px}.chip:before{content:'';width:7px;height:7px;border-radius:50%;background:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 22px}.card,.block{border:1px solid var(--line);background:var(--panel);padding:16px}.card{width:100%;text-align:left;border-top:3px solid #795b47;min-height:140px}.card[aria-pressed=true]{border-top-color:var(--hot);box-shadow:inset 0 0 0 1px #bd804477}.card strong{display:block;font-size:1.12rem;margin:10px 0 3px}.card small,.sub{color:var(--quiet);font-size:.85rem}
+.columns{display:grid;grid-template-columns:1.7fr 1fr;gap:14px;margin-bottom:20px}.empty{border:1px dashed #694a3a;padding:16px;margin:13px 0;background:#1e1917}.empty strong{display:block}.note{font-size:.85rem}
+label{display:block;font-size:.9rem;font-weight:700;margin-bottom:4px}input{width:100%;min-height:44px;background:#1d1816;border:1px solid #88705b;padding:8px}.primary{min-height:44px;background:var(--hot);color:#2c1b15;border:0;padding:8px 14px;font-weight:800;margin-top:8px}
+footer{padding:12px 0 30px;border-top:1px solid var(--line);color:var(--quiet)}
+@media(max-width:700px){.grid,.columns{grid-template-columns:1fr}.card{min-height:104px}.hero:after{display:none}.wrap{width:min(100% - 22px,1120px)}}
+</style></head>
+<body><header><div class="wrap"><div class="brand">НЕСРАЛ <span class="mono">/ ПОРТАЛ</span></div><nav aria-label="Разделы"><a href="#events">Испытания</a><a href="#board">Зачёт</a><a href="#profile">Профиль</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div class="mono">Pacific Rush · Первый вечер</div><h1>Ливень по заявкам</h1><p>Кинотеатр → пирс. Три контрольные точки. Один зачётный заезд. Камеры дают клипы, но не вычитают секунды.</p><span class="chip">Предпросмотр портала</span></section>
+<section id="events" aria-labelledby="events-title"><div class="titlebar"><h2 id="events-title">Выбери лот</h2><span class="sub">Отдельный зачёт для каждого условия</span></div>
+<div class="grid" role="group" aria-label="Условия">
+<button class="card" data-lot="wet" aria-pressed="true"><span class="mono">01 / Ливень</span><strong>Осадки согласованы</strong><small>Мокрый асфальт с первой секунды.</small></button>
+<button class="card" data-lot="late" aria-pressed="false"><span class="mono">02 / Переменная погода</span><strong>Отложенный ливень</strong><small>Дождь начинается после первого КП.</small></button>
+<button class="card" data-lot="dry" aria-pressed="false"><span class="mono">03 / Сухо</span><strong>Экономтариф</strong><small>Сухо и без нитро.</small></button>
+</div></section>
+<div class="columns"><section class="block" id="board" aria-labelledby="board-title"><div class="titlebar"><div><div class="mono">Табло</div><h2 id="board-title" aria-live="polite">Осадки согласованы</h2></div><span class="sub">Время · клипы · статус</span></div>
+<div class="empty"><strong>Общий зачёт ещё не открыт</strong><p>После подключения сервера здесь появятся проверенные результаты игроков. Локальные рекорды из игры пока не загружаются.</p></div><p class="note">Маршрут через камеры и прямой маршрут идут в один зачёт, если лот одинаковый. В зачёт попадает только проезд всех КП по порядку.</p></section>
+<section class="block" id="profile" aria-labelledby="profile-title"><div class="mono">Клубная карточка</div><h2 id="profile-title">Твой профиль</h2><p class="note">Пока ник хранится только в этом браузере. Это не онлайн-аккаунт.</p><form id="nickname"><label for="nick">Ник</label><input id="nick" name="nick" autocomplete="nickname" minlength="2" maxlength="24" required placeholder="Например, Радиошум"><button class="primary" type="submit">Сохранить ник</button></form><p id="notice" role="status"></p></section></div>
+</main><footer><div class="wrap">НЕСРАЛ · Вымышленный турнир. Не связан с реальными мероприятиями.</div></footer>
+<script>
+'use strict';
+const cards=[...document.querySelectorAll('[data-lot]')];
+const selected=location.hash.match(/^#lot-(wet|late|dry)$/)?.[1];
+function choose(card,write){for(const x of cards)x.setAttribute('aria-pressed',String(x===card));document.getElementById('board-title').textContent=card.querySelector('strong').textContent;if(write)try{history.replaceState(null,'','#lot-'+card.dataset.lot)}catch{}}
+for(const card of cards)card.addEventListener('click',()=>choose(card,true));if(selected)choose(cards.find(x=>x.dataset.lot===selected),false);
+const form=document.getElementById('nickname'),input=document.getElementById('nick'),notice=document.getElementById('notice');
+try{input.value=localStorage.getItem('nesral.portal.nickname')||'';}catch{}
+form.addEventListener('submit',e=>{e.preventDefault();const n=input.value.trim();if(n.length<2){notice.textContent='Минимум два символа.';return;}try{localStorage.setItem('nesral.portal.nickname',n);notice.textContent='Ник сохранён на этом устройстве: '+n;}catch{notice.textContent='Браузер заблокировал локальное сохранение.';}});
+</script></body></html>
