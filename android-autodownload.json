@@ -1,0 +1,8 @@
+{
+  "appId": "com.maxdot.pacificrush.kitezh",
+  "versionCode": 46,
+  "versionName": "1.26.20-preview",
+  "bytes": 496177,
+  "sha256": "144b0f3ac135499c4ef69fecdf6d5d3ac77c5fa7d8240e2ea758dc4cdb5757b6",
+  "changelog": "Автоматическая загрузка обновлений внутри игры после подключения закрытого канала."
+}

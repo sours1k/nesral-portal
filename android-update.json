@@ -1,6 +1,6 @@
 {
   "appId": "com.maxdot.pacificrush.kitezh",
-  "versionCode": 45,
-  "versionName": "1.26.19-preview",
-  "changelog": "Режим «Город и покатушки»: старт сразу за рулём, без заданий, интерьеров, захвата и розыска."
+  "versionCode": 46,
+  "versionName": "1.26.20-preview",
+  "changelog": "Автоматическая загрузка обновлений внутри игры после подключения закрытого канала."
 }
